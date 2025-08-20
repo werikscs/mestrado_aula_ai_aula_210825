@@ -50,3 +50,34 @@ conda remove <package_name>
 ```
 conda config --show channels
 ```
+
+# Jupyer Lab
+### start Jupyter Lab
+```
+jupyter lab
+```
+### stop Jupyter Lab
+```
+jupyter lab stop
+```
+### install Jupyter Lab extension
+```
+jupyter labextension install <extension_name>
+```
+### list Jupyter Lab extensions
+```
+jupyter labextension list
+```
+### remove Jupyter Lab extension
+```
+jupyter labextension remove <extension_name>
+```
+### update Jupyter Lab extension
+
+```
+jupyter labextension update <extension_name>
+```
+### export Jupyter Lab configuration
+```
+jupyter lab config --export > jupyter_lab_config.py
+```
