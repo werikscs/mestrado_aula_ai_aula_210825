@@ -149,7 +149,6 @@ dependencies:
   - typing-inspection=0.4.0
   - typing_extensions=4.12.2
   - typing_utils=0.1.0
-  - tzdata=2025b
   - uri-template=1.3.0
   - urllib3=2.5.0
   - wcwidth=0.2.13
@@ -168,4 +167,74 @@ dependencies:
   - zlib=1.2.13
   - zstandard=0.23.0
   - zstd=1.5.6
+  - pip:
+      - aiohappyeyeballs==2.6.1
+      - aiohttp==3.12.15
+      - aiosignal==1.4.0
+      - cachetools==5.5.2
+      - click==8.2.1
+      - cohere==5.17.0
+      - dataclasses-json==0.6.7
+      - ddgs==9.5.4
+      - distro==1.9.0
+      - duckduckgo-search==8.1.1
+      - eval-type-backport==0.2.2
+      - fastavro==1.12.0
+      - filelock==3.19.1
+      - filetype==1.2.0
+      - frozenlist==1.7.0
+      - fsspec==2025.7.0
+      - google-ai-generativelanguage==0.6.15
+      - google-api-core==2.25.1
+      - google-api-python-client==2.179.0
+      - google-auth==2.40.3
+      - google-auth-httplib2==0.2.0
+      - google-genai==1.4.0
+      - google-generativeai==0.8.5
+      - googleapis-common-protos==1.70.0
+      - groq==0.31.0
+      - grpcio==1.74.0
+      - grpcio-status==1.71.2
+      - hf-xet==1.1.8
+      - httplib2==0.22.0
+      - httpx-sse==0.4.0
+      - huggingface-hub==0.34.4
+      - invoke==2.2.0
+      - ipywidgets==8.1.7
+      - jupyterlab-widgets==3.0.15
+      - langchain-cohere==0.4.5
+      - langchain-community==0.3.23
+      - langchain-experimental==0.3.4
+      - langchain-google-genai==2.0.10
+      - langchain-groq==0.3.2
+      - langchain-mistralai==0.2.10
+      - lxml==6.0.0
+      - marshmallow==3.26.1
+      - mistralai==1.9.7
+      - multidict==6.6.4
+      - mypy-extensions==1.1.0
+      - numpy==2.3.2
+      - pandas==2.3.2
+      - pandas-datareader==0.10.0
+      - primp==0.15.0
+      - propcache==0.3.2
+      - proto-plus==1.26.1
+      - protobuf==5.29.5
+      - pyasn1==0.6.1
+      - pyasn1-modules==0.4.2
+      - pydantic-settings==2.10.1
+      - pyparsing==3.2.3
+      - python-dotenv==1.1.1
+      - rsa==4.9.1
+      - tokenizers==0.21.4
+      - tqdm==4.67.1
+      - types-pyyaml==6.0.12.20250809
+      - types-requests==2.32.4.20250809
+      - typing-inspect==0.9.0
+      - tzdata==2025.2
+      - uritemplate==4.2.0
+      - websockets==14.2
+      - widgetsnbextension==4.0.14
+      - wikipedia==1.4.0
+      - yarl==1.20.1
 prefix: /opt/conda/envs/aula_210825
